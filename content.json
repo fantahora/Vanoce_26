@@ -70,7 +70,14 @@
     "news": "Věděli jste, že při pálení žáhy nemusíte spoléhat pouze na antacida? Výzkum publikovaný v roce 2022 v časopise The American Journal of Gastroenterology ukázal, že i poloha při spánku může ovlivnit působení žaludeční kyseliny na jícen. Vědci zjistili, že při ležení na levém boku byla kyselina z jícnu odstraněna výrazně rychleji než při ležení na pravém boku nebo na zádech. Svou roli zde pravděpodobně hraje anatomické uspořádání žaludku a působení gravitace. Pokud to tedy o Vánocích přeženete s cukrovím, řízky a bramborovým salátem, vzpomeňte si na tento výzkum.",
     "source": "https://journals.lww.com/ajg/abstract/10.14309/ajg.0000000000001588~associations-between-sleep-position-and-nocturnal"
   },
-  "11": {},
+  "11": {
+    "Advanced": "a) Při výrobě plošných spojů se využívá i leptání. K tomu je možné využít 20% roztok kyseliny dusičné. Kolik gramů vody je třeba ke zředění 67% kyseliny o hustotě 1,40 g/cm3 , pokud jí v láhvi zbývá 30 ml.\n\n\nb) Při pájení se historicky využívala eutektická slitina obsahující přibližně 61,9 % cínu a 38,1 % olova (hmotnostní procenta).\n\nc) Vypočítej hmotnosti jednotlivých kovů potřebných k výrobě 250 g této slitiny, a výpočítej látkové množství obou kovů.\n\nd) Porovnej teplotu tání této slitiny s teplotami tání čistého cínu a olova, a důvod proč to tak je. \n\n\n",
+    "title": "Lití olova a slitiny",
+    "Junior": "a) Proč se při vánočním lití tradičně používalo právě olovo? Uveď jeho teplotu tání.\n\nb) Proč je olovo zdraví nebezpečné a jakým kovem jej můžeme při této tradici nahradit?\n\nc) Vysvětli, co je slitina, a uveď alespoň tři příklady slitin a jejich využití.",
+    "Expert": "Nízkotavitelné slitiny se využívají mimo jiné v tepelných pojistkách. Při překročení určité teploty se tavný spoj roztaví a umožní aktivaci bezpečnostního mechanismu.\n\nJednou z nízkotavitelných slitin je Fieldův kov, který obsahuje:\nKov\t        Hmotnostní procento\nBismut\t32,5 %\nIndium\t51 %\nCín\t        16,5 %\n\n\na) Vypočítej hmotnosti jednotlivých kovů potřebných k výrobě 120 tavných spojů, z nichž každý obsahuje 2,5 g slitiny.\n\n\nb) Vypočítej molární zlomky jednotlivých kovů ve slitině.\n\nc) Vysvětli pojmy eutektikum, solidus a liquidus.\n\nd) Pomocí přiloženého fázového diagramu slitiny Pb–Sn urči její eutektické složení a teplotu tání.\n\ne) Vysvětli, proč je pro výrobu tavných pojistek výhodné využívat slitiny s eutektickým složením.",
+    "news": "",
+    "greeting": "Lití olova patří mezi tradiční vánoční zvyky, při kterých se lidé snaží z tvarů ztuhlého kovu předpovědět svou budoucnost. Olovo má však i svou temnou stránku. V 70. letech 20. století se v polských Katovicích lékaři setkávali s dětmi trpícími otravou olovem v důsledku průmyslového znečištění. Olovo je totiž toxický kov, který může poškodit nervovou soustavu a negativně ovlivnit vývoj dětí.\n\nDnes lze při vánočním lití olovo nahradit jinými kovy či nízkotavitelnými slitinami. Věděli jste ale, že některé slitiny mají nižší teplotu tání než kterýkoliv z kovů, z nichž jsou složeny?"
+  },
   "12": {},
   "13": {},
   "14": {},
